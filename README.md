@@ -13,6 +13,10 @@
 Dilip Kumar Pahari, Hirak Pahari. "Efficacy and safety of low-dose everolimus and tacrolimus in kidney transplant recipients: A retrospective study". *World Journal of Transplantation* 2026; 16(2): 118249.
 DOI: [10.5500/wjt.v16.i2.118249](https://doi.org/10.5500/wjt.v16.i2.118249). Europe PMC: [PMC13250774](https://europepmc.org/article/PMC/PMC13250774).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table
 
 Table 1 lists, for 36 patients (KT-01 to KT-36): age, gender, pre-transplant diabetes, time from kidney transplantation to the everolimus switch (years), and serum creatinine before and one month after the switch (mg/dL). The caption is "Demographic data and timing of everolimus switch and creatinine results".
@@ -169,7 +173,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated.** None in the article.
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
